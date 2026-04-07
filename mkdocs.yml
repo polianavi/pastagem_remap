@@ -1,0 +1,6 @@
+site_name: Documentação - Classificação Pastagem Santa Catarina
+site_author: Poliana Vieira dos Prazeres
+  name: readthedocs
+ 
+nav:
+  - 'Home': 'index.md'
